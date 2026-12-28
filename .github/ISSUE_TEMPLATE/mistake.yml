@@ -1,0 +1,10 @@
+name: Report a mistake or a missing language
+description: Something is wrong or your language is missing / Fehler oder fehlende Sprache melden
+title: "[Fix] "
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong or missing? / Was stimmt nicht oder fehlt?
+    validations:
+      required: true

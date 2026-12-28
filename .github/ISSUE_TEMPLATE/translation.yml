@@ -1,0 +1,25 @@
+name: Post a translation
+description: Send new or better texts for a language / Übersetzung einschicken
+title: "[Translation] "
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language / Sprache
+      placeholder: Français
+    validations:
+      required: true
+  - type: textarea
+    id: texts
+    attributes:
+      label: Your texts / Deine Texte
+      description: One per line, for example "GO! = C'est parti !". You can also paste a whole file.
+    validations:
+      required: true
+  - type: checkboxes
+    id: own
+    attributes:
+      label: Permission / Erlaubnis
+      options:
+        - label: I wrote this translation myself and it may be used and changed in Tentasplash.
+          required: true
